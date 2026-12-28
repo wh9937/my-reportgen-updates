@@ -1,13 +1,4 @@
 {
   "schema_version": 1,
-  "releases": [
-    {
-      "version": "4.0.1",
-      "filename": "MY_reportgen-4.0.1.zip",
-      "url": "https://github.com/wh9937/my-reportgen-updates/releases/download/v4.0.1/MY_reportgen-4.0.1.zip",
-      "sha256": "7f839c403933b849adc869d971ef10ceb1eaa2b744fdab1063b1daf4b1a69bf2",
-      "published_at": "2026-12-28",
-      "notes": "自动更新测试版本"
-    }
-  ]
+  "releases": []
 }
