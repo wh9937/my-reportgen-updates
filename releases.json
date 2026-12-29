@@ -5,9 +5,9 @@
       "version": "4.0.1",
       "filename": "MY_reportgen-4.0.1.zip",
       "url": "https://gh-proxy.com/https://github.com/wh9937/my-reportgen-updates/releases/download/v4.0.1/MY_reportgen-4.0.1.zip",
-      "sha256": "92dcb3b871737797604a0759993d7b51d856931597aa3c4d09c4750e2595b62e",
+      "sha256": "1cd35d1b750eb06e54cc308a13ab3c1794813d699c9de867fb4e003fc9cc82ec",
       "published_at": "2026-12-29",
-      "notes": "正式版本：修复动态模板工况混入、交付导出与压缩进度"
+      "notes": "正式版本：动态特性/不同短路比报告按勾选工况生成长标题与工况表"
     }
   ]
 }
