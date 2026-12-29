@@ -2,6 +2,14 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "4.0.2",
+      "filename": "MY_reportgen-4.0.2.zip",
+      "url": "https://gh-proxy.com/https://github.com/wh9937/my-reportgen-updates/releases/download/v4.0.2/MY_reportgen-4.0.2.zip",
+      "sha256": "822108fcf06ea732596bc6ccf50958e7cb49382fe2ebe2e3ffb2aa2a220c0671",
+      "published_at": "2026-12-29",
+      "notes": "V4.0.2：短时故障计算稳态区间1；对比界面新增可调频段与阻抗偏差计算表；报告阻抗验证章节新增阻抗偏差表及整章开关（默认包含，可一键选择加/不加）。"
+    },
+    {
       "version": "4.0.1",
       "filename": "MY_reportgen-4.0.1.zip",
       "url": "https://gh-proxy.com/https://github.com/wh9937/my-reportgen-updates/releases/download/v4.0.1/MY_reportgen-4.0.1.zip",
